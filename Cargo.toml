@@ -34,7 +34,7 @@ ureq = { version = "2.12", features = ["json"] }
 # Bundled SQLite so macOS/Linux CI does not need libsqlite3 or a sqlite3 binary.
 # Used for exact session-id lookups in OpenCode's local opencode.db, omp's
 # models.db, and Devin CLI's sessions.db.
-rusqlite = { version = "0.32.1", features = ["bundled"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
 
 # Only used to put the Codex app-server in its own process group.
 [target.'cfg(unix)'.dependencies]
